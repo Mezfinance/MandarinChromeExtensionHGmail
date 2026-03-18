@@ -1,0 +1,193 @@
+/* GmailTranslate — Popup Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 320px;
+  font-family: 'Google Sans', 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #fff;
+  color: #202124;
+}
+
+.popup-container {
+  padding: 20px;
+}
+
+.popup-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #202124;
+}
+
+.popup-subtitle {
+  font-size: 12px;
+  color: #5f6368;
+  margin-top: 2px;
+  margin-bottom: 16px;
+}
+
+/* Status indicator */
+.status {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.status-ok {
+  background: #e6f4ea;
+  color: #137333;
+}
+
+.status-warning {
+  background: #fef7e0;
+  color: #b06000;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 16px;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #3c4043;
+  margin-bottom: 6px;
+}
+
+.hint {
+  font-size: 11px;
+  color: #80868b;
+  margin-top: 4px;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #1a73e8;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-primary {
+  background: #1a73e8;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #1765cc;
+}
+
+.btn-small {
+  padding: 4px 12px;
+  font-size: 12px;
+}
+
+.btn-danger {
+  background: #fce8e6;
+  color: #d93025;
+}
+
+.btn-danger:hover {
+  background: #f5c6c2;
+}
+
+/* Key display */
+.key-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #f1f3f4;
+  border-radius: 6px;
+}
+
+.masked-key {
+  font-size: 13px;
+  color: #5f6368;
+  font-family: 'Roboto Mono', monospace;
+}
+
+/* Toggle switch */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 22px;
+}
+
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #dadce0;
+  border-radius: 22px;
+  transition: background 0.3s;
+}
+
+.toggle-slider::before {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 2px;
+  bottom: 2px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.toggle input:checked + .toggle-slider {
+  background: #1a73e8;
+}
+
+.toggle input:checked + .toggle-slider::before {
+  transform: translateX(18px);
+}

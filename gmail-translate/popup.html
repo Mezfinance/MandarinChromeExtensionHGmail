@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GmailTranslate Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1 class="popup-title">🌐 GmailTranslate</h1>
+    <p class="popup-subtitle">Mandarin ↔ English for Gmail</p>
+
+    <div id="status" class="status status-warning">⚠️ No API Key</div>
+
+    <div class="section">
+      <label class="label" for="apiKeyInput">Anthropic API Key</label>
+      <div id="keyDisplay" class="key-display" style="display: none;">
+        <span id="maskedKey" class="masked-key"></span>
+        <button id="clearKeyBtn" class="btn btn-small btn-danger">Clear</button>
+      </div>
+      <div id="keyInput" class="input-group">
+        <input type="password" id="apiKeyInput" placeholder="sk-ant-api03-..." autocomplete="off">
+        <button id="saveKeyBtn" class="btn btn-primary">Save</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="toggle-row">
+        <label class="label" for="autoTranslateToggle">Auto-translate Mandarin emails</label>
+        <label class="toggle">
+          <input type="checkbox" id="autoTranslateToggle">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <p class="hint">When on, Mandarin emails translate automatically on open</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
